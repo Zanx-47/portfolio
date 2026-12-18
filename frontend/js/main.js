@@ -26,7 +26,7 @@ function renderProjects() {
         card.innerHTML = `
             <h3>${p.name}</h3>
             <p>${p.description}</p>
-            <a href="${p.link}" class="btn" style="display:incline-block; margin-top:1rem;">View project</a>
+            <a href="${p.link}" class="btn" style="display:inline-block; margin-top:1rem;">View project</a>
             `;
             projectsGrid.appendChild(card);  
     });

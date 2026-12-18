@@ -55,26 +55,3 @@ app.post('/api/contato', async (req, res) => {
 app.listen(PORT, () => {
   console.log(`Server running at http://localhost:${PORT}`);
 });
-
-app.post('/api/contato', async (req, res) => {
-  const { nome, email, mensagem } = req.body;
-
-  if (!nome || !email || !mensagem) {
-    return res.status(400).json({ error: 'Nome, email e mensagem são obrigatórios' });
-  }
-
-  try {
-    const result = await pool.query(
-      'INSERT INTO contatos (nome, email, mensagem) VALUES ($1, $2, $3) RETURNING id, created_at',
-      [nome, email, mensagem]
-    );
-    res.status(201).json({
-      message: 'Mensagem salva com sucesso!',
-      id: result.rows[0].id,
-      created_at: result.rows[0].created_at
-    });
-  } catch (error) {
-    console.error(error);
-    res.status(500).json({ error: 'Erro ao salvar mensagem' });
-  }
-});
