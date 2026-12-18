@@ -33,8 +33,15 @@ C:\Users\User\Desktop\portfolio\
 │   ├── .gitignore
 │   ├── package.json
 │   └── node_modules\
+├── frontend\             <- FRONT-END (apenas HTML, CSS e JS)
+│   ├── index.html
+│   ├── css\
+│   │   └── style.css
+│   ├── js\
+│   │   └── main.js
+│   └── README.md
 ├── AGENTS.md             <- este arquivo
-└── README.md             <- índice com links para os projetos (opcional)
+└── README.md             <- índice com links para os projetos
 ```
 
 **Regras importantes:**
@@ -52,6 +59,7 @@ C:\Users\User\Desktop\portfolio\
 | Backend | Node.js + Express | Servidor e rotas da API |
 | Banco | PostgreSQL (`pg`) | Armazenar dados dos projetos (futuro) |
 | Config | dotenv | Ler variáveis do arquivo `.env` |
+| CORS | cors | Permitir requisições do frontend no navegador |
 | Versionamento | Git + GitHub | Salvar histórico e publicar o código |
 
 ---
@@ -95,8 +103,8 @@ node_modules/
 
 ## 5. Estado atual (o que já está pronto)
 
-- [x] Pasta `portfolio/frontend/` criada com `index.html`, `css/style.css`, `js/main.js`.
-- [x] Pasta `portfolio/api/` criada com `server.js`, `.env`, `package.json`, `node_modules/`.
+- [x] Pasta `portfolio/frontend/` criada com `index.html`, `css/style.css`, `js/main.js`, `README.md`.
+- [x] Pasta `portfolio/api/` criada com `server.js`, `.env`, `.gitignore`, `package.json`, `node_modules/`.
 - [x] `npm init -y` e `npm install express pg dotenv cors` executados com sucesso dentro de `api/`.
 - [x] `server.js` escrito com Express, pg, dotenv, cors, rotas `GET /`, `GET /api/projects` e `POST /api/contato`, e `app.listen`.
 - [x] Servidor testado — online em `http://localhost:3000` e `http://localhost:3000/api/projects`.
@@ -105,8 +113,12 @@ node_modules/
 - [x] `.env` atualizado com a `DATABASE_URL` real.
 - [x] CORS habilitado na API (permite requisições do frontend aberto diretamente no navegador).
 - [x] Formulário de contato do frontend envia para `POST /api/contato` de verdade.
-- [ ] Inicializar Git em `frontend/` e `api/`, criar `.gitignore`, criar repositórios no GitHub e fazer push.
-- [ ] Criar `frontend/README.md`.
+- [x] Pasta `site/` renomeada para `frontend/`.
+- [x] Tema escuro aplicado no CSS.
+- [x] Link do LinkedIn atualizado.
+- [x] Projeto "Portfolio Site" removido da lista de projetos.
+- [x] Git inicializado, repositório criado no GitHub e push realizado.
+- [x] `README.md` criado na raiz do repositório.
 - [ ] Adicionar projeto React posteriormente (de acordo com o roadmap).
 
 ---
@@ -149,12 +161,7 @@ Não precisa do Node. Basta dar duplo clique em `C:\Users\User\Desktop\portfolio
 
 ## 9. Próximos passos (ordem sugerida)
 
-1. Testar se `node server.js` funciona na pasta `api/`.
-2. Instalar PostgreSQL localmente ou criar banco grátis na nuvem.
-3. Atualizar o `.env` com a `DATABASE_URL` real.
-4. Testar `http://localhost:3000/api/projects` no navegador.
-5. Inicializar Git e subir para o GitHub.
-6. (Depois) adicionar um projeto em React.
+1. (Depois) Adicionar um projeto em React.
 
 ---
 
