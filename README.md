@@ -62,5 +62,5 @@ A API precisa estar rodando (passo 2) para funcionar.
 - Arquivo api/.env configurado com DATABASE_URL
  Nunca suba o arquivo .env nem a pasta node_modules/ para o GitHub.
  Licença
-Este projeto é um portfólio pessoal. Livre para estudo e referência.
+Portfólio pessoal desenvolvido para processos seletivos de estágio e faculdade.
 Feito com por Pedro Zancanaro
