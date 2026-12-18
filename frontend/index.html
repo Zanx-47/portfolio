@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Pedro Zancanaro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header with navigation -->
+     <header>
+        <nav class="container">
+            <h1 class="logo">Pedro Zancanaro</h1>
+            <button id="menuBtn">☰</button>
+            <ul id="menu" class="hidden">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+     </header>
+
+     <!-- Hero section -->
+     <section id="hero">
+        <div class="container hero-content">
+            <h2>Computer Science Student · Web Developer</h2>
+            <p>Final year of integrated technical high school at a federal institute</p>
+            <a href="#projects" class="btn">View my projects</a>
+        </div>
+     </section>
+
+     <!-- Projects -->
+     <section id="projects" class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid" id="projectsGrid">
+            <!-- Projects will be inserted here by JavaScript-->
+        </div>
+     </section>
+
+     <!-- Contact -->
+     <section id="contact" class="container">
+        <h2>Contact</h2>
+        <div class="contact-wrap">
+            <div class="contact-info">
+                <p><strong>Email:</strong> <a href="mailto:pedrozancanaro@proton.me">pedrozancanaro@proton.me</a></p>
+                <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/pedro-henrique-betto-zancanaro-b75231457/" target="_blank" rel="noopener noreferrer">linkedin.com/in/pedro-henrique-betto-zancanaro</a></p>
+                <p>Ou preencha o formulário abaixo:</p>
+            </div>
+            <form id="contactForm">
+                <input type="text" name="nome" placeholder="Seu nome" required>
+                <input type="email" name="email" placeholder="Seu e-mail" required>
+                <textarea name="mensagem" placeholder="Sua mensagem" required></textarea>
+                <button type="submit">Enviar mensagem</button>
+                <div id="formStatus"></div>
+            </form>
+        </div>
+     </section>
+
+  <footer class="container">
+    <p>© 2027 Pedro Zancanaro. Built with HTML, CSS, and JavaScript.</p>
+    <p>Email: pedrozancanaro@proton.me</p>
+  </footer>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
